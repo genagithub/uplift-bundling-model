@@ -122,7 +122,7 @@ def update_graph(slct_cat):
     
     uplift_val = best_bundle["final_uplift_USD"]
     color_u = "#2ecc71" if uplift_val >= 0 else "#e74c3c"
-    uplift = html.Span(f"{"+" if uplift_val > 0 else ""}${uplift_val:,.0f}", style={"color": color_u})
+    uplift = html.Span(f"{'+' if uplift_val > 0 else ''}${uplift_val:,.0f}", style={"color": color_u})
     
     aov_bundle = best_bundle["original_price_combo"] * 0.85
     
