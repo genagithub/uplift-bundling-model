@@ -1,7 +1,7 @@
 ### 🔁 Estimación de Uplift mediante estrategia de Bundling
 
 #### 🎯 Contexto del problema de negocio 
-Los sectores de Marketing y Ventas buscan diseñar ofertas de paquetes de productos combinados (bundling), pero carecen de visibilidad sobre qué artículos rinden mejor juntos y cuál es su impacto real en el margen neto de beneficios. 
+Los equipos de Marketing y Ventas buscan diseñar ofertas de paquetes de productos combinados (bundling), pero carecen de visibilidad sobre qué artículos rinden mejor juntos y cuál es su impacto real en el margen neto de beneficios. 
 
 Para superar este enfoque intuitivo, el objetivo se basa en crear distintos algoritmos que guíen el objetivo estratégico a través del análisis de afinidad y el modelado de respuesta, siendo el resultado final un modelo de inteligencia comercial que determina de forma analítica el incremento real neto (uplift) de las ofertas combinadas.
 
@@ -16,11 +16,12 @@ El diseño técnico de algoritmo se basó en combinar técnicas de aprendizaje n
 ---
 
 #### 🚀 Solución analítica: Simulador estratégico de ofertas
-el resultado final es una herramienta interactiva que prioriza la simulación de escenarios cruzados, permitiendo predecir la elasticidad de la demanda y el impacto neto incremental (uplift) de cada oferta combinada:
+el resultado final es una aplicación interactiva que prioriza la simulación de escenarios cruzados, permitiendo predecir la elasticidad de la demanda y el impacto neto incremental (uplift) de cada oferta combinada:
+- **Análisis de afinidad por categoría:** Visualiza la distribución de productos demandados por la categoría seleccionada y sus mayores afinidades detectadas.
 - **Modelado de respuesta:** Predice de forma anticipada la mejora o el cambio en el comportamiento de compra de los clientes ante las estrategias de ofertas integradas.
 - **Optimización de margen:** Filtra las combinaciones para mostrar solo los paquetes de productos que maximizan el retorno financiero sin destruir el valor de la marca.
 
 ---
 
 #### 📌 Propósito: Impacto estratégico
-**Iniciativa de ofertas:** Mediante su integración de forma analítica en el proceso de diseño de campañas comerciales como un simulador de ofertas combinadas de productos (bundling) asistido por IA, la herramienta dota a los equipos de Marketing y Ventas la capacidad de proyectar escenarios de demanda y calcular con precisión el beneficio neto incremental (uplift) de empaquetar ciertos productos antes de su lanzamiento al mercado.
+**Iniciativa de ofertas:** Integrado en el proceso de diseño de campañas comerciales como un simulador de ofertas combinadas de productos (bundling) asistido por IA, la herramienta dota a los equipos de Marketing y Ventas la capacidad de proyectar escenarios de demanda y calcular con precisión el beneficio neto incremental (uplift) de empaquetar ciertos productos antes de su lanzamiento al mercado.
