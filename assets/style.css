@@ -6,19 +6,32 @@
     justify-content: center;
     align-items: center;
 }
-a{
-  text-decoration: none;
-}
-.e5_title{
-    font-size: 1.7em;
-    font-family: sans-serif;
-    font-weight: bold;
+.e5_div_title{
+    width: 90%;
+    margin: 5px 0 15px 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
     text-align: center;
     color: white;
+    font-family:"no-roboto", sans-serif;
     text-shadow: -1px -1px 0 #000, 1px -1px 0 #000, -1px  1px 0 #000, 1px  1px 0 #000;
-    margin-top: 25px
 }
-.e5_title:hover{
+.e5_span{
+    font-size: 1em;
+    color: '#95a5a6';
+    margin: 0 10px
+}
+.e5_title {
+    margin: 0;
+}
+.e5_link{
+    margin: 0;
+    font-size: 1.5em;
+    color: white;
+}
+.e5_link:hover{
     cursor:pointer;
 }
 .e5_container_1{
